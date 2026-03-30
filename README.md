@@ -1,16 +1,20 @@
-## Hi there 👋
+# David Cuenca Marcos
 
-<!--
-**illuminatus503/illuminatus503** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI + Backend engineer building APIs, automation, and real-time data products.
 
-Here are some ideas to get you started:
+I focus on practical backend systems, developer tooling, bots, schedulers, and data-intensive applications that can be shipped and maintained in production.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core stack
+- Python, FastAPI, TypeScript, Next.js
+- PostgreSQL, Docker, CI workflows
+- Automation, integrations, and real-time systems
+
+## Featured projects
+- [Recordabot](https://github.com/illuminatus503/Recordabot): multi-channel reminder bot and scheduling API for Telegram, WhatsApp, and email.
+- [Ibiltari](https://github.com/illuminatus503/Ibiltari): transport alerts and real-time arrivals backend for the Basque Country.
+- [miles-and-rates](https://github.com/illuminatus503/miles-and-rates): award travel intelligence platform for miles valuation and fare comparison.
+- [Portfolio_David](https://github.com/illuminatus503/Portfolio_David): personal portfolio built with React, Node.js, PostgreSQL, and Vercel.
+
+## Links
+- LinkedIn: https://www.linkedin.com/in/david-cuenca-marcos-03b7121b5
+- GitHub: https://github.com/illuminatus503
